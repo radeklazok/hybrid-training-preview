@@ -2,10 +2,10 @@
   "target": "pr-27",
   "branch": "codex/period-analytics",
   "pr": 27,
-  "sha": "bec256026d7d13f5f98a7d3c4e77f80eb2251efe",
-  "short_sha": "bec2560",
+  "sha": "a8fcab17fbd3103483a3961c726b24e237ada010",
+  "short_sha": "a8fcab1",
   "version": "pr-27",
-  "generated_at": "2026-11-28T19:42:18.581000+00:00",
+  "generated_at": "2026-11-28T20:16:44.880000+00:00",
   "screenshots": [
     {
       "file": "timeline-periods.png",
@@ -264,7 +264,7 @@
       "title": "Running comparison · Unified working scope and heart rate"
     }
   ],
-  "run_id": 46182082747,
+  "run_id": 46185073084,
   "run_attempt": 1,
   "demo_time": "2026-11-14T11:00:00Z",
   "timezone": "Europe/Prague",
