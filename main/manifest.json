@@ -2,10 +2,10 @@
   "target": "main",
   "branch": "main",
   "pr": null,
-  "sha": "b997acc565c1cd8f5e7c8517cacc3510b611c4f6",
-  "short_sha": "b997acc",
+  "sha": "9e90bf124529fa607c71cd282a0be2e15ba4139f",
+  "short_sha": "9e90bf1",
   "version": "main",
-  "generated_at": "2026-11-27T19:52:30.069000+00:00",
+  "generated_at": "2026-11-28T15:36:04.111000+00:00",
   "screenshots": [
     {
       "file": "timeline-periods.png",
@@ -201,27 +201,27 @@
     },
     {
       "file": "running-desktop.png",
-      "title": "Running detail · Entire workout selected"
+      "title": "Running detail · Default Whole workout and aligned panels"
     },
     {
       "file": "running-interval.png",
-      "title": "Running detail · recorded interval"
+      "title": "Running detail · Working interval and recorded lap boundaries"
     },
     {
       "file": "running-autolap.png",
-      "title": "Running detail · final partial Garmin lap"
+      "title": "Running detail · Final partial recorded lap"
     },
     {
       "file": "running-dynamics.png",
-      "title": "Running detail · vertical oscillation"
+      "title": "Running detail · Active interval vertical oscillation"
     },
     {
       "file": "running-dark.png",
-      "title": "Running detail · Entire workout selected in dark mode"
+      "title": "Running detail · Whole workout in dark mode"
     },
     {
       "file": "running-mobile.png",
-      "title": "Running detail · Celý trénink in Czech touch layout"
+      "title": "Running detail · Whole workout in Czech touch layout"
     },
     {
       "file": "administration-fit-files.png",
@@ -260,11 +260,11 @@
       "title": "Overview — comparison inside a historical result"
     },
     {
-      "file": "analytics-overview-completed-dark.png",
-      "title": "Overview — integrated comparison on a completed workout in dark mode"
+      "file": "running-comparison-heart-rate.png",
+      "title": "Running comparison · Unified working scope and heart rate"
     }
   ],
-  "run_id": 46059200736,
+  "run_id": 46160330246,
   "run_attempt": 1,
   "demo_time": "2026-11-14T11:00:00Z",
   "timezone": "Europe/Prague",
