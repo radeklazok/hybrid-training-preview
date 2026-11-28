@@ -2,10 +2,10 @@
   "target": "pr-26",
   "branch": "codex/running-comparison",
   "pr": 26,
-  "sha": "ffa06da361c67ba0059997ae9aec1ec8243e48c6",
-  "short_sha": "ffa06da",
+  "sha": "91228d83f9b176b13b894a3aa1ed50c8696176a6",
+  "short_sha": "91228d8",
   "version": "pr-26",
-  "generated_at": "2026-11-28T14:38:38.735000+00:00",
+  "generated_at": "2026-11-28T15:16:53.132000+00:00",
   "screenshots": [
     {
       "file": "timeline-periods.png",
@@ -264,7 +264,7 @@
       "title": "Running comparison · Unified working scope and heart rate"
     }
   ],
-  "run_id": 46155397444,
+  "run_id": 46158616912,
   "run_attempt": 1,
   "demo_time": "2026-11-14T11:00:00Z",
   "timezone": "Europe/Prague",
