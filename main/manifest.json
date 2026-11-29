@@ -2,10 +2,10 @@
   "target": "main",
   "branch": "main",
   "pr": null,
-  "sha": "9bf5804cd81eac0d73a08daaeb88168b988e85b8",
-  "short_sha": "9bf5804",
+  "sha": "c675366805f85838b6ebdba56135ca07b8a37332",
+  "short_sha": "c675366",
   "version": "main",
-  "generated_at": "2026-11-29T11:41:20.389000+00:00",
+  "generated_at": "2026-11-29T12:24:32.782000+00:00",
   "screenshots": [
     {
       "file": "timeline-periods.png",
@@ -264,7 +264,7 @@
       "title": "Running comparison · Unified working scope and heart rate"
     }
   ],
-  "run_id": 46258077807,
+  "run_id": 46261613775,
   "run_attempt": 1,
   "demo_time": "2026-11-14T11:00:00Z",
   "timezone": "Europe/Prague",
