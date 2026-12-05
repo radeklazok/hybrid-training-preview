@@ -2,10 +2,10 @@
   "target": "pr-34",
   "branch": "codex/administration-redesign",
   "pr": 34,
-  "sha": "9e371ea3c7bbb85c4ad9983f67f7a296daae68d5",
-  "short_sha": "9e371ea",
+  "sha": "b9896fb25462f36e6eeb13826e183aa6bcc346f7",
+  "short_sha": "b9896fb",
   "version": "pr-34",
-  "generated_at": "2026-12-05T20:03:06.075000+00:00",
+  "generated_at": "2026-12-05T20:20:58.368000+00:00",
   "screenshots": [
     {
       "file": "timeline-periods.png",
@@ -264,7 +264,7 @@
       "title": "Running comparison · Unified working scope and heart rate"
     }
   ],
-  "run_id": 47562453209,
+  "run_id": 47564212355,
   "run_attempt": 1,
   "demo_time": "2026-11-14T11:00:00Z",
   "timezone": "Europe/Prague",
