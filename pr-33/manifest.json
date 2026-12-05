@@ -2,10 +2,10 @@
   "target": "pr-33",
   "branch": "codex/exercise-catalog-standardization-redesign",
   "pr": 33,
-  "sha": "4c842450ce0e2b218a9e916f4f337a041b1ae0f2",
-  "short_sha": "4c84245",
+  "sha": "ed40ce327ca06c4ebe0676b341760fee5ab41244",
+  "short_sha": "ed40ce3",
   "version": "pr-33",
-  "generated_at": "2026-12-05T12:51:19.397000+00:00",
+  "generated_at": "2026-12-05T19:09:04.250000+00:00",
   "screenshots": [
     {
       "file": "timeline-periods.png",
@@ -264,7 +264,7 @@
       "title": "Running comparison · Unified working scope and heart rate"
     }
   ],
-  "run_id": 47521317020,
+  "run_id": 47557268936,
   "run_attempt": 1,
   "demo_time": "2026-11-14T11:00:00Z",
   "timezone": "Europe/Prague",
